@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.eduassess.auth.AuthServiceTests
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 15.37 s -- in com.eduassess.auth.AuthServiceTests
